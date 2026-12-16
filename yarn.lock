@@ -3921,10 +3921,10 @@ hasown@^2.0.2, hasown@^2.0.4:
   dependencies:
     function-bind "^1.1.2"
 
-helmet@^8.3.1:
-  version "8.3.1"
-  resolved "https://registry.yarnpkg.com/helmet/-/helmet-8.3.1.tgz#fc61c27c68b7111649264300f8556b0bf54fd9b4"
-  integrity sha512-lanF8Fty4Q28Mg8A6FVPhBTgtEb+grzFhwLyc2VzWqHUN7/i1BAeObw7ChDB4aN+hSQJmF+w+53wYpuEV851lg==
+helmet@^9.0.0:
+  version "9.0.0"
+  resolved "https://registry.yarnpkg.com/helmet/-/helmet-9.0.0.tgz#cc1cd4d19e1af0a2be2a2216300edbe25583485d"
+  integrity sha512-qUB7OsI+3U0xCSYLJZE10TwIwG+I87WtJYUhSc/A/uEiWMYW8y425Ey8OODnZXm+P8WCr8qdtWEMHnH2D/bgfg==
 
 homedir-polyfill@^1.0.1:
   version "1.0.3"
