@@ -15,7 +15,7 @@ import {
 } from '../utils/errors';
 import { config } from '../config';
 import { create as gcsStorageCreate } from '../logic/gcs';
-import { ApiError } from '@google-cloud/storage';
+import { GaxiosError } from '@google-cloud/storage';
 
 export function profileRoutes() {
   const router = new Router();
@@ -90,7 +90,7 @@ export function profileRoutes() {
         await storage.deleteFile(profileToken);
       } catch (error: any) {
         if ('code' in error && 'message' in error) {
-          const { code } = error as ApiError;
+          const { code } = error as GaxiosError;
           if (code === 404) {
             log.info(
               'gcs_deleteProfileNotFound',
