@@ -80,7 +80,7 @@
     "prettier": "^3.10.2",
     "rimraf": "^6.1.5",
     "supertest": "^7.3.2",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   },
   "husky": {
     "hooks": {
